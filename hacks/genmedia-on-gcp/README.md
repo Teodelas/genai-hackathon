@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Welcome to the future of advertising! In this workshop, you'll step into the role of a creative director at a cutting-edge ad agency. Your mission is to create a compelling 20-30 second video advertisement for a revolutionary new product.
+Welcome to the future of advertising! In this workshop, you'll step into the role of a creative director at a cutting-edge ad agency. Your mission is to create a compelling 20-30 second video advertisement for a revolutionary new banking product.
 
 ![Challenge Overview](./images/easy-ads-overview.png)
 
