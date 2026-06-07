@@ -146,7 +146,8 @@ We've already created a storage bucket for you, make sure that all of this work 
 
 ### Learning Resources
 
-- [Vertex AI Studio Quickstart](https://cloud.google.com/vertex-ai/generative-ai/docs/start/quickstarts/quickstart)
+- [Get Started with Google Vids](https://support.google.com/docs/answer/15082958?hl=en)
+- [Created Images with Nano Banana in Gemini App](https://gemini.google.com/corp/images)
 - [Nano Banana Prompting Guide](https://developers.googleblog.com/en/how-to-prompt-gemini-2-5-flash-image-generation-for-the-best-results/)
 
 ### Tips
@@ -163,12 +164,12 @@ With your storyboard and protagonist created, it's time to bring your vision to 
 
 ### Description
 
-Using the *Veo* family of models in Vertex AI Studio, generate video clips for each of your storyboard scenes from Challenge 2. Make sure you use your generated images as references in your prompts to guide the model.
+Using the *Veo* family of models in Google Vids, generate video clips for each of your storyboard scenes from Challenge 2. Make sure you use your generated images as references in your prompts to guide the model.
 
 > [!IMPORTANT]  
 > It's fine to have background sound or noises for some parts of your video, but keep in mind that you'll be generating voice-overs in a later challenge. Also, if you need to have dialog that syncs with lips on the screen, that needs to be done during video creation time.
 
-Once finished, store your favorite clips for each scene in the storage bucket provided to you (ideally in a separate folder).
+Once finished, store your favorite clips for each scene your Google Drive shared with your team members
 
 ### Success Criteria
 
