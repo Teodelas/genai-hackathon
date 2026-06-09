@@ -147,7 +147,7 @@ We've already created a storage bucket for you, make sure that all of this work 
 ### Learning Resources
 
 - [Get Started with Google Vids](https://support.google.com/docs/answer/15082958?hl=en)
-- [Created Images with Nano Banana in Gemini App](https://gemini.google.com/corp/images)
+- [Create Images with Nano Banana in Gemini App](https://gemini.google.com/images)
 - [Nano Banana Prompting Guide](https://developers.googleblog.com/en/how-to-prompt-gemini-2-5-flash-image-generation-for-the-best-results/)
 - [Veo Prompting Guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1?e=48754805)
 
