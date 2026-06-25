@@ -118,7 +118,7 @@ resource "google_compute_firewall" "fwr_ssh" {
     protocol = "tcp"
   }
 
-  source_ranges = ["0.0.0.0/0"]
+  source_ranges = ["<specific-ip-range>"]
 
   depends_on = [ google_project_iam_member.centralized_project_binding ]
 }
@@ -132,7 +132,7 @@ resource "google_compute_firewall" "fwr_http" {
     protocol = "tcp"
   }
 
-  source_ranges = ["0.0.0.0/0"]
+  source_ranges = ["<specific-ip-range>"]
 
   depends_on = [ google_project_iam_member.centralized_project_binding ]
 }
@@ -151,7 +151,7 @@ resource "google_compute_firewall" "fwr_rdp" {
     protocol = "udp"
   }
 
-  source_ranges = ["0.0.0.0/0"]
+  source_ranges = ["<specific-ip-range>"]
 
   depends_on = [ google_project_iam_member.centralized_project_binding ]
 }
@@ -165,7 +165,7 @@ resource "google_compute_firewall" "fwr_tcp_8080" {
     protocol = "tcp"
   }
 
-  source_ranges = ["0.0.0.0/0"]
+  source_ranges = ["<specific-ip-range>"]
 
   depends_on = [ google_project_iam_member.centralized_project_binding ]
 }

@@ -66,7 +66,7 @@ resource "google_project_iam_member" "compute_sa_roles" {
 #5. NETWORKING (VPC, SUBNET, ROUTER, GATEWAY)
 resource "google_compute_network" "olh_net" {
   name                    = "olh-net"
-  auto_create_subnetworks = false # Matches --subnet-mode=custom
+  auto_create_subnetworks = true # Matches --subnet-mode=custom
 }
 
 resource "google_compute_subnetwork" "olh_subnet" {

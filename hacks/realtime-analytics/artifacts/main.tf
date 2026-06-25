@@ -39,7 +39,7 @@ resource "google_project_iam_member" "default_editor" {
 
 resource "google_compute_network" "vpc_sample" {
   name                    = "vpc-${local.suffix}"
-  auto_create_subnetworks = false
+  auto_create_subnetworks = true
 
   depends_on = [
     google_project_service.compute_api

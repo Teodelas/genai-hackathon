@@ -41,7 +41,7 @@ resource "google_compute_firewall" "fwr_vizrt_vectar" {
     protocol = "udp"
   }
 
-  source_ranges = ["0.0.0.0/0"]
+  source_ranges = ["<specific-ip-range>"]
 }
 
 resource "google_compute_address" "vectar" {
