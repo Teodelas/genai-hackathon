@@ -135,7 +135,7 @@ resource "google_redis_instance" "instance" {
   redis_version           = "REDIS_6_X"
   region                  = var.gcp_region
   tier                    = "BASIC"
-  transit_encryption_mode = "DISABLED"
+  transit_encryption_mode = "SERVER_AUTHENTICATION"
   depends_on = [
     google_project_service.redis
   ]
@@ -156,7 +156,7 @@ resource "google_sql_database_instance" "instance" {
     availability_type = "ZONAL"
 
     backup_configuration {
-      enabled                        = false
+      enabled                        = true
       point_in_time_recovery_enabled = false
     }
 
@@ -166,7 +166,7 @@ resource "google_sql_database_instance" "instance" {
     disk_type             = "PD_HDD"
 
     ip_configuration {
-      ipv4_enabled = true
+      ipv4_enabled = false
     }
 
     deletion_protection_enabled = false
